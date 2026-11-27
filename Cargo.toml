@@ -1,6 +1,8 @@
 [package]
 name = "laseredit"
 version = "0.2.0"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/petr-komin/laseredit"
 edition = "2024"
 description = "Laser Edit – příprava G-kódu pro laser (LinuxCNC): text, SVG, bitmapy"
 

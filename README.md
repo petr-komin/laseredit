@@ -51,3 +51,8 @@ Vyvíjeno a používáno na Debianu 13.
 | `gcode.rs` | G-code LinuxCNC (M67/M68 E… Q…), GRBL |
 | `engine.rs` | mezipaměť geometrie, sestavení drah pro export |
 | `app.rs` | okno (egui): plátno, panely, zpět/znovu, ukládání |
+
+## Licence
+
+GNU GPL verze 3 nebo novější ([LICENSE](LICENSE)). Program můžeš volně používat, upravovat
+a šířit; upravené verze, které šíříš dál, musí zůstat pod stejnou licencí i se zdrojovým kódem.
