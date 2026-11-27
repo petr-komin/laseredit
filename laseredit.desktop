@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Laser Edit
+Comment=Příprava G-kódu pro laser (text, SVG, bitmapy)
+Exec=laseredit %f
+Icon=laseredit
+Terminal=false
+Categories=Graphics;Engineering;
+MimeType=application/x-laseredit;
