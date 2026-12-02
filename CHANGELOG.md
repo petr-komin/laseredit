@@ -4,6 +4,10 @@
 Spuštěnou verzi ukáže titulek okna, menu Nápověda nebo `laseredit --version`
 (za číslem je datum sestavení a commit).
 
+## 0.3.0 – 2. 12. 2026
+
+- Ikona aplikace (okno, panel úloh, menu aplikací).
+
 ## 0.2.1 – 2. 12. 2026
 
 - Oprava: v textových polích nefungovala schránka (Ctrl+V / Ctrl+C / Ctrl+X).

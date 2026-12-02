@@ -7,3 +7,4 @@ Icon=laseredit
 Terminal=false
 Categories=Graphics;Engineering;
 MimeType=application/x-laseredit;
+StartupWMClass=laseredit

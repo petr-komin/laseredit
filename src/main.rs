@@ -49,6 +49,13 @@ fn export_cli(path: &std::path::Path) -> Result<String, String> {
     ))
 }
 
+/// Ikona okna (panel úloh, Alt+Tab) – vložená do programu.
+fn icon() -> Option<egui::IconData> {
+    let img = image::load_from_memory(include_bytes!("../assets/laseredit.png")).ok()?.into_rgba8();
+    let (width, height) = img.dimensions();
+    Some(egui::IconData { rgba: img.into_raw(), width, height })
+}
+
 fn main() -> eframe::Result<()> {
     let args: Vec<std::ffi::OsString> = std::env::args_os().skip(1).collect();
     if args.first().is_some_and(|a| a == "--version" || a == "-V") {
@@ -69,8 +76,12 @@ fn main() -> eframe::Result<()> {
         std::process::exit(if ok { 0 } else { 1 });
     }
     let open = args.first().map(std::path::PathBuf::from);
+    let mut viewport = egui::ViewportBuilder::default();
+    if let Some(i) = icon() {
+        viewport = viewport.with_icon(i);
+    }
     let options = eframe::NativeOptions {
-        viewport: egui::ViewportBuilder::default()
+        viewport: viewport
             .with_title("Laser Edit")
             .with_app_id("laseredit")
             .with_inner_size([1400.0, 900.0])
