@@ -4,6 +4,10 @@
 Spuštěnou verzi ukáže titulek okna, menu Nápověda nebo `laseredit --version`
 (za číslem je datum sestavení a commit).
 
+## 0.2.1 – 2. 12. 2026
+
+- Oprava: v textových polích nefungovala schránka (Ctrl+V / Ctrl+C / Ctrl+X).
+
 ## 0.2.0 – 27. 11. 2026
 
 - Potvrzení před smazáním objektu (Enter = smazat, Esc = zrušit).
